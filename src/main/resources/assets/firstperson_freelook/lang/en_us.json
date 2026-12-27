@@ -1,0 +1,12 @@
+{
+  "key.categories.freelook": "Free Look",
+  "key.freelook.hold": "Free Look (Hold)",
+  "firstperson_freelook.configuration.enabled": "Mod Enabled:",
+  "firstperson_freelook.configuration.returnTime": "Camera Return Time:",
+  "firstperson_freelook.configuration.maxLeft": "Max Left Offset:",
+  "firstperson_freelook.configuration.maxRight": "Max Right Offset:",
+  "firstperson_freelook.configuration.maxUp": "Max Up Offset:",
+  "firstperson_freelook.configuration.maxDown": "Max Down Offset:",
+  "firstperson_freelook.configuration.omniLook": "Omni-Look Enabled:",
+  "firstperson_freelook.configuration.thirdPersonOmniLook": "Third Person Omni-Look Enabled:"
+}

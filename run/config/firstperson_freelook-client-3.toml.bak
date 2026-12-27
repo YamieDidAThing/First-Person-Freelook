@@ -1,0 +1,20 @@
+#Turns free look on or off
+enabled = true
+#Seconds the camera takes to return to centre. 0 = instant
+# Default: 0.25
+# Range: 0.0 ~ 3.0
+returnTime = 0.25
+# Default: 90.0
+# Range: 0.0 ~ 180.0
+maxLeft = 90.0
+# Default: 90.0
+# Range: 0.0 ~ 180.0
+maxRight = 90.0
+# Default: 50.0
+# Range: 0.0 ~ 90.0
+maxUp = 50.0
+# Default: 50.0
+# Range: 0.0 ~ 90.0
+maxDown = 50.0
+#Ignores the max offsets so you can look in any direction
+omniLook = true

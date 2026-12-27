@@ -1,0 +1,8 @@
+/gamemode survival
+/gamerule doDaylightCycle false
+/gamerule doMobSpawning false
+/gamemode creative
+/kill @e[type=!minecraft:player]
+/gamemode survival
+/effect give @s minecraft:regeneration 10 5
+/effect give @s minecraft:saturation 2 2
