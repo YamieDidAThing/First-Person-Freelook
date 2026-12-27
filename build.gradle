@@ -33,18 +33,6 @@ neoForge {
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
 
-        client2 {
-            client()
-
-            gameDirectory = project.file("run/client2")
-            programArguments.addAll("--username", "Dev2")
-        }
-
-        server {
-            server()
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
-        }
-
         gameTestServer {
             type = "gameTestServer"
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
